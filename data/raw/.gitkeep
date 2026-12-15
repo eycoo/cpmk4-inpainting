@@ -1,0 +1,4 @@
+# Simpan minimal 10 foto asli (EXIF utuh) beserta pasangan frame NRP di folder ini.
+# Contoh penamaan:
+#   img_01.jpg        (foto utama)
+#   img_01_nrp.jpg    (foto kertas NRP 5054241038 + tanggal di lokasi yang sama)

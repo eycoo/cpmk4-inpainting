@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Model weights (must NOT be committed per assignment rules; use scripts/download_models.py)
+weights/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Assignment PDF & local smoke artifacts
+Tugas_CPMK4_Visi_Komputer_16.pdf
+tests/smoke_outputs/
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
