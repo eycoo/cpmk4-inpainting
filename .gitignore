@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Model weights (must NOT be committed per assignment rules; use scripts/download_models.py)
+weights/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Assignment PDF & local smoke artifacts
+Tugas_CPMK4_Visi_Komputer_16.pdf
+tests/smoke_outputs/
+tests/smoke_data/
+tests/smoke_personal/
+tests/smoke_mask_config.json
+
+# Salinan WhatsApp, hasil percobaan dan respons mentah tidak untuk publikasi
+data/datagw/
+data/pilot/
+outputs_pilot/
+outputs/survey/survey_responses.csv
+outputs/survey/FORM_SURVEI.md
+outputs/live_demo/
+outputs/demo_r*/
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

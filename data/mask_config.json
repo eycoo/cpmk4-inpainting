@@ -1,0 +1,12 @@
+{
+  "img_01": {"category": "textured", "center_xy": [0.50, 0.50], "note": "Serat keset hijau dari dekat"},
+  "img_02": {"category": "textured", "center_xy": [0.48, 0.64], "note": "Dedaunan dan bunga merah-putih"},
+  "img_03": {"category": "structural", "center_xy": [0.46, 0.58], "note": "Persilangan sambungan panel biru dan abu-abu"},
+  "img_04": {"category": "structural", "center_xy": [0.50, 0.34], "note": "Batas horizontal pot biru dan daun"},
+  "img_05": {"category": "general", "center_xy": [0.50, 0.42], "note": "Bayangan pada bidang abu-abu"},
+  "img_06": {"category": "structural", "center_xy": [0.44, 0.34], "note": "Garis panel dengan penanda jalur evakuasi"},
+  "img_07": {"category": "textured", "center_xy": [0.50, 0.56], "note": "Keset hijau dari jauh"},
+  "img_09": {"category": "general", "center_xy": [0.61, 0.62], "note": "Pantulan terang pada permukaan abu-abu"},
+  "img_10": {"category": "general", "center_xy": [0.50, 0.65], "note": "Bercak gelap dan gradasi cahaya"},
+  "img_11": {"category": "general", "center_xy": [0.60, 0.60], "note": "Goresan tipis pada bidang polos"}
+}

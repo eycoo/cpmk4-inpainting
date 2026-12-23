@@ -1,0 +1,22 @@
+{
+  "img_01.jpg": {
+    "category": "textured",
+    "center_xy": [0.5, 0.55],
+    "note": "Area rumput/bata/kain bermotif (syarat minimal 2 foto bertekstur)"
+  },
+  "img_02.jpg": {
+    "category": "textured",
+    "center_xy": [0.45, 0.5],
+    "note": "Foto bertekstur kedua"
+  },
+  "img_03.jpg": {
+    "category": "structural",
+    "center_xy": [0.5, 0.5],
+    "note": "Area hilang besar memotong struktur tepi bangunan/pagar/tangga (syarat minimal 1 kasus)"
+  },
+  "img_04.jpg": {
+    "category": "general",
+    "center_xy": [0.5, 0.5],
+    "note": "Foto lingkungan kampus ITS / pribadi lainnya"
+  }
+}

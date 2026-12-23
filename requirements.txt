@@ -1,0 +1,14 @@
+numpy>=1.24.0
+opencv-python>=4.8.0
+Pillow>=10.0.0
+scikit-image>=0.21.0
+scipy>=1.11.0
+matplotlib>=3.8.0
+pandas>=2.0.0
+torch>=2.1.0
+torchvision>=0.16.0
+lpips>=0.1.4
+tqdm>=4.66.0
+python-pptx>=0.6.23
+ipykernel>=6.0.0
+ipywidgets>=8.0.0
