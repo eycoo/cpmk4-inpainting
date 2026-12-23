@@ -1,0 +1,11 @@
+filename,width,height,exif_tag_count,has_camera_info,has_timestamp,exif_intact,Make,Model,DateTimeOriginal,Software,source,nrp_frame
+img_01.jpg,1200,1600,0,False,False,False,,,,,personal,img_01_nrp.jpg
+img_02.jpg,1200,1600,0,False,False,False,,,,,personal,img_02_nrp.jpg
+img_03.jpg,1200,1600,0,False,False,False,,,,,personal,img_03_nrp.jpg
+img_04.jpg,1200,1600,0,False,False,False,,,,,personal,img_04_nrp.jpg
+img_05.jpg,1200,1600,0,False,False,False,,,,,personal,img_05_nrp.jpg
+img_06.jpg,1200,1600,0,False,False,False,,,,,personal,
+img_07.jpg,1200,1600,0,False,False,False,,,,,personal,
+img_09.jpg,1200,1600,0,False,False,False,,,,,personal,
+img_10.jpg,1200,1600,0,False,False,False,,,,,personal,
+img_11.jpg,1200,1600,0,False,False,False,,,,,personal,

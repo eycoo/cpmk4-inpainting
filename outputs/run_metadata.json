@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-12-23T10:51:23",
+  "nrp": "5054241038",
+  "student": "Ahmad Naufal Farras",
+  "track": "Track I: Inpainting (Telea vs. Navier-Stokes vs. LaMa)",
+  "mask_variation": "Square mask 10%, 25%, 40%",
+  "seed": 42,
+  "max_size": 768,
+  "default_radius": 3,
+  "ablation_radii": [
+    1,
+    3,
+    7,
+    15,
+    31
+  ],
+  "ablation_ratio": 0.25,
+  "personal_image_count": 10,
+  "external_image_count": 0,
+  "device_info": {
+    "os": "Windows 10",
+    "python": "3.10.0",
+    "cpu": "AMD Ryzen 9 8945HS w/ Radeon 780M Graphics",
+    "opencv": "4.11.0",
+    "pytorch": "2.13.0+cu126",
+    "active_device": "cuda",
+    "cuda_available": true,
+    "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "gpu_vram_gb": 8.0
+  },
+  "batches": [
+    {
+      "timestamp": "2026-12-15T20:23:23",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T10:51:23",
+      "images": [
+        "img_09.jpg",
+        "img_10.jpg",
+        "img_11.jpg"
+      ]
+    }
+  ]
+}

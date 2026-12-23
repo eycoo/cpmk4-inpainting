@@ -1,0 +1,56 @@
+{
+  "Q01": {
+    "image": "img_01.jpg",
+    "mask_ratio_pct": 25,
+    "mapping": {
+      "A": "navier_stokes",
+      "B": "telea",
+      "C": "lama"
+    }
+  },
+  "Q02": {
+    "image": "img_02.jpg",
+    "mask_ratio_pct": 25,
+    "mapping": {
+      "A": "lama",
+      "B": "navier_stokes",
+      "C": "telea"
+    }
+  },
+  "Q03": {
+    "image": "img_03.jpg",
+    "mask_ratio_pct": 25,
+    "mapping": {
+      "A": "navier_stokes",
+      "B": "lama",
+      "C": "telea"
+    }
+  },
+  "Q04": {
+    "image": "img_04.jpg",
+    "mask_ratio_pct": 25,
+    "mapping": {
+      "A": "navier_stokes",
+      "B": "lama",
+      "C": "telea"
+    }
+  },
+  "Q05": {
+    "image": "img_05.jpg",
+    "mask_ratio_pct": 25,
+    "mapping": {
+      "A": "navier_stokes",
+      "B": "telea",
+      "C": "lama"
+    }
+  },
+  "Q06": {
+    "image": "img_06.jpg",
+    "mask_ratio_pct": 25,
+    "mapping": {
+      "A": "telea",
+      "B": "navier_stokes",
+      "C": "lama"
+    }
+  }
+}

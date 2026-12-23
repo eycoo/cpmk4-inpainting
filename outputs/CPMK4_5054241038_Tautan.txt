@@ -1,0 +1,10 @@
+Ahmad Naufal Farras · 5054241038
+Visi Komputer (N) · CPMK 4 · Image Inpainting
+
+Repositori GitHub
+https://github.com/eycoo/cpmk4-inpainting
+
+Video demo (4 menit 3 detik)
+https://github.com/eycoo/cpmk4-inpainting/releases/tag/video-demo
+
+Buka bagian Assets pada halaman video untuk mengunduh berkas MP4.
